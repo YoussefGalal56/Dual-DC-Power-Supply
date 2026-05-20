@@ -1,4 +1,4 @@
-## Project 02 — ⚡ Dual DC Power Supply
+## Project — ⚡ Dual DC Power Supply
 
 [![Status](https://img.shields.io/badge/Status-Complete-brightgreen?style=flat-square)](https://img.shields.io/badge/Status-Complete-brightgreen?style=flat-square)
 [![Module](https://img.shields.io/badge/Module-Electronics%20%26%20Circuits-blue?style=flat-square)](https://img.shields.io/badge/Module-Electronics%20%26%20Circuits-blue?style=flat-square)
